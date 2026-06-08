@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Janice Ivana — Database Analyst & Data Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ──────────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">JI<span class="dot">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="resume.pdf" class="btn-nav" target="_blank">Resume</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ──────────────────────────────────────────────────── -->
+  <header class="hero" id="home">
+    <div class="hero-bg">
+      <canvas id="grid-canvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="tag">Open to Opportunities</span></p>
+      <h1 class="hero-name">Janice<br /><span class="accent">Ivana</span></h1>
+      <p class="hero-title">
+        Database Analyst &amp; Administrator
+        <span class="sep">|</span>
+        Data Engineer
+      </p>
+      <p class="hero-sub">
+        Data Science graduate skilled in SQL, Python, and relational database design —
+        with proven impact improving data accuracy, automating validation workflows,
+        and building scalable end-to-end data pipelines.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-val">3.7</span><span class="stat-lbl">GPA / 4.0</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-val">82.9</span><span class="stat-lbl">WAM — Monash</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-val">50%</span><span class="stat-lbl">Data Accuracy Gain</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </div>
+  </header>
+
+  <!-- ── ABOUT ─────────────────────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2>Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a <strong>Data Science graduate from Monash University</strong> with hands-on
+            experience across analytics, database engineering, and backend systems. I'm skilled in
+            SQL, Python, and relational database design — with proven impact improving data
+            accuracy, reducing investigation time, and automating validation workflows.
+          </p>
+          <p>
+            My work spans the full data lifecycle: designing schemas, building ETL pipelines,
+            tuning query performance, and delivering dashboards and predictive models that drive
+            real business decisions. I've worked as an <em>Assistant Lecturer in Database Systems</em>
+            at Monash University and as a <em>Data Integrity Specialist</em> at Valores Global.
+          </p>
+          <p>
+            I'm seeking roles as a <strong>Data Analyst</strong>, <strong>Data Engineer</strong>,
+            <strong>Database Administrator</strong>, or <strong>Backend Data Engineer</strong> —
+            anywhere I can turn raw data into reliable, business-ready insight.
+          </p>
+          <div class="about-links">
+            <a href="https://github.com/janivana23" target="_blank" class="icon-link">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              github.com/janivana23
+            </a>
+          </div>
+        </div>
+        <div class="about-card-wrap">
+          <div class="about-card">
+            <div class="card-row">
+              <span class="card-icon">&#x1F5C4;</span>
+              <div>
+                <p class="card-label">Focus Area</p>
+                <p class="card-val">Database Admin &amp; Data Engineering</p>
+              </div>
+            </div>
+            <div class="card-row">
+              <span class="card-icon">&#x1F4CD;</span>
+              <div>
+                <p class="card-label">Location</p>
+                <p class="card-val">Singapore &nbsp;|&nbsp; Open to Remote</p>
+              </div>
+            </div>
+            <div class="card-row">
+              <span class="card-icon">&#x1F393;</span>
+              <div>
+                <p class="card-label">Education</p>
+                <p class="card-val">BCS Data Science — Monash University</p>
+              </div>
+            </div>
+            <div class="card-row">
+              <span class="card-icon">&#x1F527;</span>
+              <div>
+                <p class="card-label">Primary Stack</p>
+                <p class="card-val">SQL · Python · PySpark · Oracle</p>
+              </div>
+            </div>
+            <div class="card-row">
+              <span class="card-icon">&#x1F310;</span>
+              <div>
+                <p class="card-label">Languages</p>
+                <p class="card-val">English · Indonesian · Chinese</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ────────────────────────────────────────────────── -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2>Technical Toolkit</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-icon">&#x1F5C3;</span> Databases
+          </h3>
+          <div class="skill-tags">
+            <span class="stag stag-primary">PostgreSQL</span>
+            <span class="stag stag-primary">MySQL</span>
+            <span class="stag stag-primary">Oracle</span>
+            <span class="stag stag-primary">SQL Server</span>
+            <span class="stag">MongoDB</span>
+            <span class="stag">SQLite</span>
+          </div>
+          <div class="skill-bars">
+            <div class="bar-item"><span>Oracle / SQL Server</span><div class="bar"><div class="bar-fill" style="--pct:85%"></div></div></div>
+            <div class="bar-item"><span>Schema Design &amp; Optimisation</span><div class="bar"><div class="bar-fill" style="--pct:88%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-icon">&#x1F40D;</span> Programming
+          </h3>
+          <div class="skill-tags">
+            <span class="stag stag-primary">Python</span>
+            <span class="stag stag-primary">SQL / PLSQL</span>
+            <span class="stag stag-primary">PySpark</span>
+            <span class="stag">R</span>
+            <span class="stag">JavaScript</span>
+          </div>
+          <div class="skill-bars">
+            <div class="bar-item"><span>Python</span><div class="bar"><div class="bar-fill" style="--pct:88%"></div></div></div>
+            <div class="bar-item"><span>SQL / PLSQL</span><div class="bar"><div class="bar-fill" style="--pct:90%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-icon">&#x2699;&#xFE0F;</span> Data Engineering
+          </h3>
+          <div class="skill-tags">
+            <span class="stag stag-primary">ETL Pipelines</span>
+            <span class="stag stag-primary">Apache Spark</span>
+            <span class="stag stag-primary">Data Pipelines</span>
+            <span class="stag">Automation</span>
+            <span class="stag">APIs</span>
+            <span class="stag">Backend Logic</span>
+          </div>
+          <div class="skill-bars">
+            <div class="bar-item"><span>Pipeline Automation</span><div class="bar"><div class="bar-fill" style="--pct:80%"></div></div></div>
+            <div class="bar-item"><span>PySpark / Spark SQL</span><div class="bar"><div class="bar-fill" style="--pct:78%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-icon">&#x1F4CA;</span> Analysis &amp; ML
+          </h3>
+          <div class="skill-tags">
+            <span class="stag stag-primary">Predictive Modelling</span>
+            <span class="stag stag-primary">Pandas</span>
+            <span class="stag stag-primary">Statistical Analysis</span>
+            <span class="stag">Anomaly Detection</span>
+            <span class="stag">Scikit-learn</span>
+          </div>
+          <div class="skill-bars">
+            <div class="bar-item"><span>Predictive Modelling</span><div class="bar"><div class="bar-fill" style="--pct:82%"></div></div></div>
+            <div class="bar-item"><span>EDA &amp; Feature Engineering</span><div class="bar"><div class="bar-fill" style="--pct:85%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-icon">&#x1F4BB;</span> Tools &amp; Cloud
+          </h3>
+          <div class="skill-tags">
+            <span class="stag stag-primary">Tableau</span>
+            <span class="stag stag-primary">Streamlit</span>
+            <span class="stag stag-primary">Git</span>
+            <span class="stag">Firebase</span>
+            <span class="stag">AWS (foundational)</span>
+            <span class="stag">Excel</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3 class="skill-group-title">
+            <span class="skill-icon">&#x1F527;</span> DB Admin
+          </h3>
+          <div class="skill-tags">
+            <span class="stag stag-primary">Query Optimisation</span>
+            <span class="stag stag-primary">Indexing</span>
+            <span class="stag stag-primary">Stored Procedures</span>
+            <span class="stag">Triggers</span>
+            <span class="stag">Transaction Handling</span>
+            <span class="stag">Data Integrity</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ──────────────────────────────────────────────── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Projects</span>
+        <h2>What I've Built</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-header">
+            <div class="project-type">PySpark · Spark SQL · Python · Tableau</div>
+            <div class="project-links">
+              <a href="https://github.com/janivana23/mrt_pyspark" target="_blank" title="View on GitHub">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Predictive Modelling of MRT &amp; LRT Ridership — Singapore</h3>
+          <p class="project-desc">
+            Large-scale analysis of Singapore MRT passenger data using EDA, forecasting, clustering,
+            and Spark SQL to identify peak periods, high-traffic stations, and demand patterns.
+            Built predictive models using Random Forest and Gradient Boosting, plus an interactive
+            Tableau dashboard for geospatial and temporal ridership insights.
+          </p>
+          <div class="project-highlights">
+            <span>&#x2714; Spark SQL at Scale</span>
+            <span>&#x2714; Random Forest &amp; Gradient Boosting</span>
+            <span>&#x2714; Tableau Dashboard</span>
+          </div>
+          <div class="project-stack">
+            <span>PySpark</span><span>Spark SQL</span><span>Python</span><span>Tableau</span><span>Clustering</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-type">Python · ML · Streamlit</div>
+            <div class="project-links">
+              <a href="https://github.com/janivana23/customer_churn" target="_blank" title="View on GitHub">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Telecom Customer Churn Prediction</h3>
+          <p class="project-desc">
+            End-to-end churn prediction pipeline using EDA and Logistic Regression to quantify
+            customer churn risk and identify key behavioural drivers. Delivered as an interactive
+            web app with an AI-driven <em>What-If</em> simulator for real-time retention analysis.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>Scikit-learn</span><span>Streamlit</span><span>SQL</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-type">SQL · PostgreSQL · Python</div>
+            <div class="project-links">
+              <a href="https://github.com/janivana23/Portfolio" target="_blank" title="View on GitHub">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Database SQL Portfolio</h3>
+          <p class="project-desc">
+            A curated collection of advanced SQL queries, schema designs, and database
+            administration scripts. Covers complex joins, window functions, stored procedures,
+            triggers, indexing strategies, and query performance analysis across PostgreSQL,
+            MySQL, and Oracle environments.
+          </p>
+          <div class="project-stack">
+            <span>PostgreSQL</span><span>MySQL</span><span>Oracle</span><span>Python</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-type">Backend · SQL · Analytics</div>
+            <div class="project-links">
+              <a href="https://github.com/janivana23" target="_blank" title="View on GitHub">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">POS Management System</h3>
+          <p class="project-desc">
+            Backend-integrated Point-of-Sale platform handling sales transactions, inventory
+            management, and operational analytics. Centralised dashboards deliver real-time
+            insights on stock levels, sales trends, and revenue performance across product lines.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>SQL</span><span>Backend APIs</span><span>Firebase</span>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-type">Python · Analytics · Tableau</div>
+            <div class="project-links">
+              <a href="https://github.com/janivana23" target="_blank" title="View on GitHub">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Retail Pricing Analytics</h3>
+          <p class="project-desc">
+            Analysed pricing elasticity and demand trends to support revenue optimisation for a
+            retail dataset. Delivered structured analytics workflows, elasticity models, and
+            interactive dashboards that surface actionable pricing recommendations.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>SQL</span><span>Pandas</span><span>Tableau</span>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card">
+          <div class="project-header">
+            <div class="project-type">Python · AI · SQL</div>
+            <div class="project-links">
+              <a href="https://github.com/janivana23/analyst-copilot" target="_blank" title="View on GitHub">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Analyst Copilot</h3>
+          <p class="project-desc">
+            AI-assisted analytics tool that translates natural-language questions into SQL queries,
+            executes them against a connected database, and returns structured summaries and
+            visualisations — bridging the gap between raw data and business insight.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>SQL</span><span>LLM API</span><span>Streamlit</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ────────────────────────────────────────────── -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Experience</span>
+        <h2>Work Experience</h2>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Role 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Assistant Lecturer — Database Systems</h3>
+                <p class="tl-company">Monash University &nbsp;·&nbsp; Melbourne, Australia</p>
+              </div>
+              <span class="tl-date">Nov 2024 — Present</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Built and optimised relational database schemas ensuring integrity, performance, and scalability.</li>
+              <li>Implemented SQL/PLSQL logic including stored procedures, triggers, and transaction handling.</li>
+              <li>Automated validation and grading pipelines in Python, improving consistency and efficiency across student assessments.</li>
+              <li>Resolved complex query and schema issues, reducing turnaround time by <strong>50%</strong>.</li>
+              <li>Delivered technical instruction on databases, query performance tuning, and data architecture.</li>
+            </ul>
+            <div class="tl-stack">
+              <span>PostgreSQL</span><span>Oracle</span><span>SQL/PLSQL</span><span>Python</span><span>Schema Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Data Integrity Specialist Intern</h3>
+                <p class="tl-company">Valores Global &nbsp;·&nbsp; Singapore</p>
+              </div>
+              <span class="tl-date">Feb 2025 — Apr 2025</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Established automated data validation and monitoring pipelines across enterprise systems.</li>
+              <li>Improved data accuracy by <strong>~50%</strong> and reduced investigation effort by <strong>60%</strong>.</li>
+              <li>Identified and resolved data anomalies, reducing critical inconsistencies by <strong>40%</strong>.</li>
+              <li>Produced dashboards and reports supporting operational and compliance decision-making.</li>
+            </ul>
+            <div class="tl-stack">
+              <span>Python</span><span>SQL</span><span>Data Validation</span><span>Dashboards</span><span>Automation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ─────────────────────────────────────────────── -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / Education</span>
+        <h2>Academic Background</h2>
+      </div>
+
+      <div class="edu-main">
+        <div class="edu-hero-card">
+          <div class="edu-hero-left">
+            <div class="edu-logo-block">
+              <span class="edu-logo-text">Monash</span>
+            </div>
+            <div>
+              <h3 class="edu-degree">Bachelor of Computer Science in Data Science</h3>
+              <p class="edu-school">Monash University &nbsp;·&nbsp; Australia</p>
+              <p class="edu-dates">Jul 2021 — Jul 2024 &nbsp;·&nbsp; Graduated Sep 2024</p>
+              <div class="edu-gpa-row">
+                <div class="gpa-chip"><span class="gpa-val">3.7</span><span class="gpa-lbl">GPA / 4.0</span></div>
+                <div class="gpa-chip"><span class="gpa-val">82.9</span><span class="gpa-lbl">WAM</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="courses-block">
+          <h4 class="courses-title">Key Coursework</h4>
+          <div class="courses-grid">
+            <div class="course-card hd">
+              <span class="course-code">FIT2094</span>
+              <span class="course-name">Databases</span>
+              <span class="course-grade">88 HD</span>
+            </div>
+            <div class="course-card hd">
+              <span class="course-code">FIT3152</span>
+              <span class="course-name">Data Analytics</span>
+              <span class="course-grade">93 HD</span>
+            </div>
+            <div class="course-card hd">
+              <span class="course-code">FIT3154</span>
+              <span class="course-name">Advanced Data Analysis</span>
+              <span class="course-grade">82 HD</span>
+            </div>
+            <div class="course-card hd">
+              <span class="course-code">FIT3179</span>
+              <span class="course-name">Data Visualisation</span>
+              <span class="course-grade">83 HD</span>
+            </div>
+            <div class="course-card hd">
+              <span class="course-code">FIT3163</span>
+              <span class="course-name">Data Science Project 1</span>
+              <span class="course-grade">88 HD</span>
+            </div>
+            <div class="course-card hd">
+              <span class="course-code">FIT2086</span>
+              <span class="course-name">Modelling for Data Analysis</span>
+              <span class="course-grade">85 HD</span>
+            </div>
+            <div class="course-card hd">
+              <span class="course-code">FIT1043</span>
+              <span class="course-name">Intro to Data Science</span>
+              <span class="course-grade">90 HD</span>
+            </div>
+            <div class="course-card d">
+              <span class="course-code">FIT3164</span>
+              <span class="course-name">Data Science Project 2</span>
+              <span class="course-grade">78 D</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Awards -->
+        <div class="awards-block">
+          <h4 class="courses-title">Awards &amp; Programmes</h4>
+          <div class="awards-grid">
+            <div class="award-card">
+              <span class="award-icon">&#x1F3C6;</span>
+              <div>
+                <p class="award-name">Women in IT Mentor</p>
+                <p class="award-year">2025</p>
+              </div>
+            </div>
+            <div class="award-card">
+              <span class="award-icon">&#x1F4CA;</span>
+              <div>
+                <p class="award-name">Quantium Data Analytics Programme</p>
+                <p class="award-year">Industry Programme</p>
+              </div>
+            </div>
+            <div class="award-card">
+              <span class="award-icon">&#x1F4BC;</span>
+              <div>
+                <p class="award-name">Deloitte STEM Connect Programme</p>
+                <p class="award-year">Industry Programme</p>
+              </div>
+            </div>
+            <div class="award-card">
+              <span class="award-icon">&#x1F396;&#xFE0F;</span>
+              <div>
+                <p class="award-name">Principal's Merit Award</p>
+                <p class="award-year">2021 &amp; 2022</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ───────────────────────────────────────────────── -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 / Contact</span>
+        <h2>Let's Connect</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-text">
+          <p>
+            I'm actively looking for roles in <strong>database administration</strong>,
+            <strong>data engineering</strong>, <strong>data analysis</strong>, or
+            <strong>backend data engineering</strong>. If you're working on interesting
+            data problems, I'd love to hear from you.
+          </p>
+          <p>
+            Based in Singapore, open to remote or hybrid arrangements globally.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:janivanaa@gmail.com" class="contact-card">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <p class="cc-label">Email</p>
+              <p class="cc-val">janivanaa@gmail.com</p>
+            </div>
+            <svg class="cc-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+          <a href="tel:+6589872923" class="contact-card">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.12 1.18 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg>
+            <div>
+              <p class="cc-label">Mobile</p>
+              <p class="cc-val">(+65) 89872923</p>
+            </div>
+            <svg class="cc-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+          <a href="https://github.com/janivana23" target="_blank" class="contact-card">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <div>
+              <p class="cc-label">GitHub</p>
+              <p class="cc-val">github.com/janivana23</p>
+            </div>
+            <svg class="cc-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+          <a href="resume.pdf" target="_blank" class="contact-card">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <div>
+              <p class="cc-label">Resume / CV</p>
+              <p class="cc-val">Download PDF</p>
+            </div>
+            <svg class="cc-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        Designed &amp; built by <strong>Janice Ivana</strong> &mdash; 2026
+      </p>
+      <p class="footer-stack">PostgreSQL &bull; MySQL &bull; Oracle &bull; Python &bull; PySpark &bull; Tableau</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
